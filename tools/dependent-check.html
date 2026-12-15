@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="ko" data-fs="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>건강보험 피부양자 소득·재산 기준 체크기 (2026년) | 봄날케어</title>
+<meta name="description" content="연 소득과 재산세 과세표준을 넣으면 2026년 건강보험 피부양자 요건(소득 2,000만원·재산 5.4억원)을 충족하는지, 어느 요건에 걸리는지 알려 드립니다. 입력값은 서버로 전송되지 않습니다.">
+<link rel="canonical" href="https://bomnalcare.kr/tools/dependent-check.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="건강보험 피부양자 소득·재산 기준 체크기">
+<meta property="og:description" content="소득 2,000만원·재산세 과세표준 5.4억원 기준으로 피부양자 요건을 확인합니다.">
+<meta property="og:url" content="https://bomnalcare.kr/tools/dependent-check.html">
+<meta property="og:site_name" content="봄날케어">
+<meta name="theme-color" content="#FAF5EC">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "건강보험 피부양자 소득·재산 기준 체크기",
+  "url": "https://bomnalcare.kr/tools/dependent-check.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "모든 웹 브라우저",
+  "inLanguage": "ko",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+  "description": "2026년 건강보험 피부양자 소득·재산 요건을 확인하는 무료 도구입니다."
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://bomnalcare.kr/" },
+    { "@type": "ListItem", "position": 2, "name": "자격진단", "item": "https://bomnalcare.kr/tools/index.html" },
+    { "@type": "ListItem", "position": 3, "name": "피부양자 기준 체크기" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로 가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../index.html">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <circle cx="16" cy="16" r="15" fill="#E8F0E6"></circle>
+        <path d="M16 26c0-7 3-11 9-13-1 8-4 11-9 13z" fill="#5F8468"></path>
+        <path d="M16 26c0-7-3-11-9-13 1 8 4 11 9 13z" fill="#8FAE95"></path>
+        <circle cx="16" cy="12" r="3" fill="#C9644A"></circle>
+      </svg>
+      봄날케어
+    </a>
+    <button type="button" class="font-btn" id="fontToggle" aria-label="글씨 크기 바꾸기">
+      <span aria-hidden="true" style="font-size:1.1em">가</span><span class="font-btn-label">글씨 보통</span>
+    </button>
+  </div>
+  <nav class="wrap" aria-label="주요 메뉴">
+    <ul class="site-nav">
+      <li><a href="../index.html">홈</a></li>
+      <li><a href="../category/welfare.html">복지·연금</a></li>
+      <li><a href="../category/health.html">건강·검진</a></li>
+      <li><a href="../category/living.html">생활·절약</a></li>
+      <li><a href="index.html" aria-current="page">자격진단</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <ol class="breadcrumb">
+      <li><a href="../index.html">홈</a></li>
+      <li><a href="index.html">자격진단</a></li>
+      <li>피부양자 기준 체크기</li>
+    </ol>
+
+    <p class="eyebrow">자격진단 · 건강보험</p>
+    <h1>건강보험 피부양자 소득·재산 기준 체크기</h1>
+    <p class="meta">2026년 12월 기준 · 근거: 「국민건강보험법 시행규칙」 제2조·별표1의2 · 입력값은 이 브라우저 안에서만 계산됩니다</p>
+
+    <p>피부양자는 <strong>부양요건·소득요건·재산요건</strong>을 모두 채워야 합니다. 아래에 연 소득과 재산세 과세표준을 넣으면 어느 요건에 걸리는지 알려 드립니다.</p>
+
+    <form class="tool-form" id="dependentForm" novalidate>
+      <fieldset>
+        <legend>1. 직장가입자와의 관계</legend>
+        <div class="field">
+          <div class="radio-row">
+            <label><input type="radio" name="relation" value="spouse"> 배우자</label>
+            <label><input type="radio" name="relation" value="parent" checked> 부모·조부모(직계존속)</label>
+            <label><input type="radio" name="relation" value="child"> 자녀(직계비속)와 그 배우자</label>
+            <label><input type="radio" name="relation" value="sibling"> 형제·자매</label>
+          </div>
+        </div>
+        <div class="field">
+          <span class="field-label">형제·자매인 경우, 아래 중 하나에 해당합니까?</span>
+          <div class="radio-row">
+            <label><input type="radio" name="siblingQualified" value="yes"> 예 (미혼이면서 30세 미만·65세 이상·장애인 등)</label>
+            <label><input type="radio" name="siblingQualified" value="no" checked> 아니오 / 해당 없음</label>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. 연 소득 (만원)</legend>
+        <p class="hint" style="display:block;margin:0 0 12px">1년 동안의 소득입니다. 1,000을 넣으면 연 1,000만원입니다. 없으면 0.</p>
+        <div class="field">
+          <label for="earned">근로소득</label>
+          <div class="unit-row"><input type="number" id="earned" name="earned" min="0" step="1" inputmode="numeric" value="0"><span>만원</span></div>
+        </div>
+        <div class="field">
+          <label for="pension">공적연금·연금소득 (국민연금 등)</label>
+          <div class="unit-row"><input type="number" id="pension" name="pension" min="0" step="1" inputmode="numeric" value="0"><span>만원</span></div>
+          <span class="hint">국민연금은 받은 금액 전액이 합산됩니다.</span>
+        </div>
+        <div class="field">
+          <label for="business">사업소득</label>
+          <div class="unit-row"><input type="number" id="business" name="business" min="0" step="1" inputmode="numeric" value="0"><span>만원</span></div>
+        </div>
+        <div class="field">
+          <label for="financial">이자·배당소득</label>
+          <div class="unit-row"><input type="number" id="financial" name="financial" min="0" step="1" inputmode="numeric" value="0"><span>만원</span></div>
+        </div>
+        <div class="field">
+          <label for="other">기타소득</label>
+          <div class="unit-row"><input type="number" id="other" name="other" min="0" step="1" inputmode="numeric" value="0"><span>만원</span></div>
+        </div>
+        <div class="field">
+          <span class="field-label">사업자등록이 되어 있습니까?</span>
+          <div class="radio-row">
+            <label><input type="radio" name="businessReg" value="yes"> 예</label>
+            <label><input type="radio" name="businessReg" value="no" checked> 아니오</label>
+          </div>
+        </div>
+        <div class="field">
+          <span class="field-label">주택임대소득이 있습니까?</span>
+          <div class="radio-row">
+            <label><input type="radio" name="rental" value="yes"> 예</label>
+            <label><input type="radio" name="rental" value="no" checked> 아니오</label>
+          </div>
+          <span class="hint">주택임대소득이 있으면 사업자등록 여부와 관계없이 피부양자에서 제외됩니다.</span>
+        </div>
+        <div class="field">
+          <span class="field-label">장애인·국가유공자·보훈보상대상 상이자입니까?</span>
+          <div class="radio-row">
+            <label><input type="radio" name="disabled" value="yes"> 예</label>
+            <label><input type="radio" name="disabled" value="no" checked> 아니오</label>
+          </div>
+        </div>
+        <div class="field">
+          <span class="field-label">기혼(배우자 있음)입니까?</span>
+          <div class="radio-row">
+            <label><input type="radio" name="married" value="yes"> 예</label>
+            <label><input type="radio" name="married" value="no" checked> 아니오</label>
+          </div>
+          <span class="hint">기혼자는 부부 모두 소득요건을 충족해야 합니다.</span>
+        </div>
+        <div class="field">
+          <label for="spouseIncome">배우자의 연 소득 합계</label>
+          <div class="unit-row"><input type="number" id="spouseIncome" name="spouseIncome" min="0" step="1" inputmode="numeric" value="0"><span>만원</span></div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>3. 재산 (만원)</legend>
+        <div class="field">
+          <label for="property">재산세 과세표준 합계</label>
+          <div class="unit-row"><input type="number" id="property" name="property" min="0" step="1" inputmode="numeric" value="0" placeholder="예: 30000"><span>만원</span></div>
+          <span class="hint">집값(시세)이 아니라 재산세 고지서에 적힌 <strong>과세표준</strong>입니다. 토지·건축물·주택·선박·항공기를 모두 합칩니다. 30,000을 넣으면 3억원입니다.</span>
+        </div>
+      </fieldset>
+
+      <div class="share-bar" style="border-top:0; margin-top:0; padding-top:0">
+        <button type="submit" class="btn btn-primary btn-block">결과 확인하기</button>
+        <button type="button" class="btn btn-ghost" id="exampleBtn">예시 값 넣어보기</button>
+      </div>
+    </form>
+
+    <div class="result" id="result" hidden aria-live="polite">
+      <p class="result-headline" id="resultHeadline"></p>
+      <p class="result-sub" id="resultSub"></p>
+      <div id="resultList"></div>
+    </div>
+
+    <section style="margin-top:2.4em">
+      <h2>이 체크기가 쓰는 기준</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">요건</th><th scope="col">기준</th></tr></thead>
+          <tbody>
+            <tr><td>소득 합계</td><td>연 2,000만원 이하</td></tr>
+            <tr><td>사업소득</td><td>없을 것 (사업자등록 없음 또는 장애·보훈이면 연 500만원까지 인정)</td></tr>
+            <tr><td>재산(배우자·부모·자녀 등)</td><td>재산세 과세표준 5억 4천만원 이하, 또는 5.4억 초과~9억 이하이면서 연 소득 1,000만원 이하</td></tr>
+            <tr><td>재산(형제·자매)</td><td>재산세 과세표준 1억 8천만원 이하</td></tr>
+            <tr><td>부양요건</td><td>관계별 기준 충족 (형제·자매는 미혼 30세 미만·65세 이상·장애인 등)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="disclaimer">이 도구는 공개된 기준으로 계산한 <strong>간이 점검</strong>입니다. 실제 판정은 국민건강보험공단이 국세청·지방자치단체 자료로 확인해 정합니다. 소득 반영 시점과 소득 정산에 따라 결과가 달라질 수 있으니, 공단(1577-1000)이나 누리집의 '피부양자 취득 가능 여부 조회'로 확인하세요. 자세한 내용은 <a href="../articles/health-insurance-dependent-2026.html">2026년 건강보험 피부양자 기준</a>을 보세요.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <nav aria-label="바닥글 메뉴">
+      <a href="../about.html">소개 및 편집원칙</a>
+      <a href="../privacy.html">개인정보처리방침</a>
+      <a href="../terms.html">이용약관</a>
+      <a href="../contact.html">문의</a>
+      <a href="../articles/index.html">글 전체</a>
+    </nav>
+    <p>봄날케어 · bomnalcare.kr · 50·60대 여성을 위한 생활·복지·건강 안내</p>
+    <p>© 2026 봄날케어. 이 사이트의 글은 공식 자료를 확인해 정리한 참고 정보이며, 의료·법률·세무 자문이 아닙니다.</p>
+  </div>
+</footer>
+
+<button type="button" class="to-top" aria-label="맨 위로">↑</button>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/dependent-check.js"></script>
+</body>
+</html>
