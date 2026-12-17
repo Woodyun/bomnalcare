@@ -243,6 +243,20 @@ ul.check li.warn::before { content: "?"; color: #8A6A12; }
 .result ul.check { margin: 0 0 14px; }
 .result ul.check li { font-size: 0.92em; }
 
+/* 공식 사이트 바로가기 목록 */
+.official-links { list-style: none; padding: 0; margin: 0 0 1.4em; display: grid; gap: 10px; }
+.official-links li { margin: 0; }
+.official-links a {
+  display: block; padding: 14px 16px;
+  background: var(--paper); border: 1.5px solid var(--sage-mid); border-radius: 12px;
+  text-decoration: none; font-weight: 800; color: var(--sage); line-height: 1.5;
+}
+.official-links a:hover { border-color: var(--coral); color: var(--coral); }
+.official-links a span {
+  display: block; margin-top: 2px;
+  font-weight: 500; font-size: 0.84em; color: var(--ink-2);
+}
+
 /* 다음 단계 박스 / 도구 유도 */
 .tool-cta {
   display: block; margin: 2.2em 0 1.4em;
