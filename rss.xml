@@ -5,9 +5,16 @@
     <link>https://bomnalcare.kr/</link>
     <description>50·60대 여성을 위한 생활·복지·건강 매거진. 공식 자료를 확인해 출처와 함께 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:30:00 +0900</lastBuildDate>
     <generator>build_bomnalcare_rss.py</generator>
     <atom:link href="https://bomnalcare.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2027년 1월부터 달라지는 연금·복지·건강보험 총정리 — 국민연금 10%, 생계급여 87만원, 기초연금은 4월</title>
+      <link>https://bomnalcare.kr/articles/pension-welfare-changes-2027.html</link>
+      <guid isPermaLink="true">https://bomnalcare.kr/articles/pension-welfare-changes-2027.html</guid>
+      <pubDate>Fri, 25 Dec 2026 09:30:00 +0900</pubDate>
+      <description>2027년 1월 1일부터 달라지는 연금·복지·건강보험을 50·60대 여성 눈높이로 정리했습니다. 국민연금 보험료율 9.5%→10%, 건강보험료율 7.19% 동결, 장기요양보험료율 0.9994%와 재가급여 한도 인상, 기준 중위소득 6.7% 인상(생계급여 1인 87만 5,533원), 최저임금 10,700원, 기초연금 4월 개편(국회 대기), 노인일자리 130만 개와 신청 방법까지 한눈에.</description>
+    </item>
     <item>
       <title>2026년 연말정산 총정리 — 13월의 월급, 50·60대가 꼭 챙길 공제 7가지</title>
       <link>https://bomnalcare.kr/articles/yearend-tax-settlement-2026.html</link>
