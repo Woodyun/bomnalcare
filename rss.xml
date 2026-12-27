@@ -5,9 +5,16 @@
     <link>https://bomnalcare.kr/</link>
     <description>50·60대 여성을 위한 생활·복지·건강 매거진. 공식 자료를 확인해 출처와 함께 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:30:00 +0900</lastBuildDate>
     <generator>build_bomnalcare_rss.py</generator>
     <atom:link href="https://bomnalcare.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026년 본인부담상한제·재난적의료비 총정리 — 병원비 90만원 넘으면 돌려받고, 최대 5천만원 지원</title>
+      <link>https://bomnalcare.kr/articles/medical-expense-cap-aid-2026.html</link>
+      <guid isPermaLink="true">https://bomnalcare.kr/articles/medical-expense-cap-aid-2026.html</guid>
+      <pubDate>Sun, 27 Dec 2026 09:30:00 +0900</pubDate>
+      <description>2026년 진료분 본인부담상한제 상한액(90만~843만원, 요양병원 120일 초과 143만~1,096만원), 사전급여(한 병원 843만원)와 사후환급 신청 방법, 소득 구간 짐작표, 재난적의료비 지원사업(기준 중위소득 100%·재산 7억원·연간 5,000만원·지원비율 50~80%·퇴원 후 180일)을 50·60대 눈높이로 정리했습니다.</description>
+    </item>
     <item>
       <title>2026년 퇴직 후 건강보험료 총정리 — 임의계속가입 36개월, 300만원이면 월 12만 2천원</title>
       <link>https://bomnalcare.kr/articles/health-insurance-after-retirement-2026.html</link>
