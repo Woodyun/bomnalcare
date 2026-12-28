@@ -5,9 +5,16 @@
     <link>https://bomnalcare.kr/</link>
     <description>50·60대 여성을 위한 생활·복지·건강 매거진. 공식 자료를 확인해 출처와 함께 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:30:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:30:00 +0900</lastBuildDate>
     <generator>build_bomnalcare_rss.py</generator>
     <atom:link href="https://bomnalcare.kr/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026년 귀속 근로장려금·자녀장려금 총정리 — 2027년 3월·5월 신청, 최대 330만원</title>
+      <link>https://bomnalcare.kr/articles/earned-income-tax-credit-2026.html</link>
+      <guid isPermaLink="true">https://bomnalcare.kr/articles/earned-income-tax-credit-2026.html</guid>
+      <pubDate>Mon, 28 Dec 2026 09:30:00 +0900</pubDate>
+      <description>2027년 3월 1~15일 반기신청, 5월 정기신청. 2026년 귀속 근로장려금은 단독 165만·홑벌이 285만·맞벌이 330만원, 자녀장려금은 자녀 1인당 50~100만원입니다. 소득·재산 기준과 2027년 소득분부터 오르는 금액(최대 360만원)까지 정리했습니다.</description>
+    </item>
     <item>
       <title>2026년 본인부담상한제·재난적의료비 총정리 — 병원비 90만원 넘으면 돌려받고, 최대 5천만원 지원</title>
       <link>https://bomnalcare.kr/articles/medical-expense-cap-aid-2026.html</link>
